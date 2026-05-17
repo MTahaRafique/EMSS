@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\salary.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\salary.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\salary.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\salary.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\report.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\report.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\report.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\report.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\employee.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\employee.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\employee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\employee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\department.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\department.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\department.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\department.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\attendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\attendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|c:\\users\\pc\\source\\repos\\employeemangmentsystem\\employeemangmentsystem\\attendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{15EBD8CE-D330-4F73-9668-A2EEA6A92C6D}|EmployeeMangmentSystem\\EmployeeMangmentSystem.csproj|solutionrelative:employeemangmentsystem\\attendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Employee.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Employee.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Employee.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Employee.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:21:52.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Login.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Login.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Login.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:13:22.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Login.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Login.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:13:47.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Report.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Report.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Report.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Report.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Report.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:48:37.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Report.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Report.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Report.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Report.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Report.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:49:35.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Salary.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Salary.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Salary.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Salary.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Salary.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:46:13.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Salary.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Salary.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Salary.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Salary.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Salary.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:46:45.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Employee.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Employee.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Employee.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Employee.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:21:18.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Department.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Department.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Department.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Department.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:31:22.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Department.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Department.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Department.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Department.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Department.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:30:51.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Dashboard.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:18:24.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Dashboard.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:18:02.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Attendance.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Attendance.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Attendance.aspx.cs",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Attendance.aspx.cs",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Attendance.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:41:29.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Attendance.aspx",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Attendance.aspx",
+              "RelativeDocumentMoniker": "EmployeeMangmentSystem\\Attendance.aspx",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\EmployeeMangmentSystem\\EmployeeMangmentSystem\\Attendance.aspx",
+              "RelativeToolTip": "EmployeeMangmentSystem\\Attendance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-17T11:39:56.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
